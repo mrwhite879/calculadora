@@ -22,3 +22,14 @@ grid-template-columns: 1fr 1fr;
 gap: 3px;
 }
 
+.display {
+  width: 302px;
+  background-color: teal;
+  border: 5px solid teal;
+  color: white;
+  border-radius: 8px;
+  height:30px;
+  display:flex;
+  justify-content: flex-end;
+  align-items: center;
+  }
